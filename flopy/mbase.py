@@ -61,8 +61,9 @@ class FileData:
 
 class ModelInterface:
     def __init__(self):
-        self._mg_resync = True
+        """TODO: Implement this function"""
         self._modelgrid = None
+        self._mg_resync = False
 
     def update_modelgrid(self):
         if self._modelgrid is not None:
