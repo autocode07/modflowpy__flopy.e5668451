@@ -508,6 +508,7 @@ class StructuredGrid(Grid):
         return lines
 
     @property
+    @property
     def is_regular_x(self):
         """
         Test whether the grid spacing is regular in the x direction.
